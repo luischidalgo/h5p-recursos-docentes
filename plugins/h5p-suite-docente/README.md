@@ -1,4 +1,4 @@
-# h5p-suite-docente 0.3.0-beta.2
+# h5p-suite-docente 0.3.0-beta.3
 
 Plugin de GitHub Copilot Desktop para crear localmente libros H5P Interactive Book desde un handoff de diseño. Use `skills/h5p-interactive-book-docente/SKILL.md` para el flujo y `CURRENT_SUITE_INTERFACE.md` / `SUITE_CAPABILITY_MANIFEST.json` para capacidades actuales.
 

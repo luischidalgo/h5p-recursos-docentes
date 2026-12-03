@@ -1,0 +1,6 @@
+/plugins/h5p-suite-docente/runtime/** -text
+/plugins/h5p-suite-docente/skills/h5p-interactive-book-docente/scripts/adapter.py -text
+/*.md whitespace=cr-at-eol
+/plugins/h5p-suite-docente/*.md whitespace=cr-at-eol
+/plugins/h5p-suite-docente/*.json whitespace=cr-at-eol
+/plugins/h5p-suite-docente/docs/*.md whitespace=cr-at-eol

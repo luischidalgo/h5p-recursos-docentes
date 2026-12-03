@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "h5p-suite-docente",
-  "version": "0.3.0-beta.2",
+  "version": "0.3.0-beta.3",
   "description": "Construye, valida y visualiza libros Interactive Book de H5P en Windows.",
   "keywords": [
     "h5p",

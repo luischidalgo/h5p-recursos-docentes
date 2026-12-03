@@ -1,4 +1,4 @@
-# H5P Docente ESPOCH — interfaz vigente 0.3.0-beta.2
+# H5P Docente ESPOCH — interfaz vigente 0.3.0-beta.3
 
 **Estado:** beta pública. **Sistema operativo probado:** Windows x64 en entorno local aislado. **H5P en Moodle:** no verificado.
 

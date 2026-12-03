@@ -2,7 +2,7 @@
   "schema_version": 1,
   "suite_id": "h5p-copilot-docente-espoch",
   "interface_version": "1.0",
-  "plugin_version": "0.3.0-beta.2",
+  "plugin_version": "0.3.0-beta.3",
   "status": "PUBLIC_BETA",
   "repository": "https://github.com/luischidalgo/h5p-recursos-docentes",
   "plugin_path": "plugins/h5p-suite-docente/",
@@ -123,13 +123,9 @@
     "repository": "https://github.com/luischidalgo/h5p-recursos-docentes",
     "visibility": "PUBLIC",
     "branch": "main",
-    "release_tag": "v0.3.0-beta.2",
-    "release_url": "https://github.com/luischidalgo/h5p-recursos-docentes/releases/tag/v0.3.0-beta.2",
-    "release_asset": "h5p-recursos-docentes-0.3.0-beta.2.zip",
-    "release_asset_url": "https://github.com/luischidalgo/h5p-recursos-docentes/releases/download/v0.3.0-beta.2/h5p-recursos-docentes-0.3.0-beta.2.zip",
-    "release_asset_sha256": "e24a67a6a8b679df594aed8f990001770fd702b75726230e6e0bf7893e917c4d",
-    "release_asset_bytes": 62457408,
-    "release_asset_verified": true,
-    "release_commit": "8425893db3def6024775c96c844b0f26d5005dd0"
+    "release_tag": "v0.3.0-beta.3",
+    "release_url": "https://github.com/luischidalgo/h5p-recursos-docentes/releases/tag/v0.3.0-beta.3",
+    "release_asset": "h5p-recursos-docentes-0.3.0-beta.3.zip",
+    "release_asset_url": "https://github.com/luischidalgo/h5p-recursos-docentes/releases/download/v0.3.0-beta.3/h5p-recursos-docentes-0.3.0-beta.3.zip"
   }
 }

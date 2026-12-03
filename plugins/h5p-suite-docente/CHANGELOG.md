@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0-beta.3 — F05, 2026-12-03
+
+- Se fijan sin conversión EOL todos los archivos del runtime con hashes verificados y el adapter cuyo SHA-256 comprueba el lanzador.
+- El resultado de la verificación del clon Windows con core.autocrlf=true se registra en el informe F05.
+
 ## 0.3.0-beta.2 — F05, 2026-12-03
 
 - Se publica una beta docente portable con runtime local fijado; no requiere H5P Suite, Python o Node globales.

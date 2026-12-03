@@ -1,4 +1,4 @@
-# Avisos de terceros — beta 0.3.0-beta.2
+# Avisos de terceros — beta 0.3.0-beta.3
 
 Este repositorio combina código propio con componentes de terceros. La licencia MIT del proyecto se limita a las rutas de `LICENSE_SCOPE.md`. Los avisos originales del runtime y de cada biblioteca permanecen con sus archivos.
 

@@ -1,4 +1,4 @@
-# Guía docente — H5P Recursos Docentes 0.3.0-beta.2
+# Guía docente — H5P Recursos Docentes 0.3.0-beta.3
 
 ## Instalar
 
@@ -18,5 +18,5 @@
 
 ## Descarga y límites
 
-[Paquete redistribuible beta 0.3.0-beta.2](https://github.com/luischidalgo/h5p-recursos-docentes/releases/download/v0.3.0-beta.2/h5p-recursos-docentes-0.3.0-beta.2.zip). No se verificaron instalación nueva en Copilot Desktop, segunda PC ni Moodle. MP4/WebM y los cues VTT se reprodujeron; el idioma del track VTT no quedó expuesto por H5P.Video. LIVE_VERIFIED=false y publish_allowed=false.
+[Paquete redistribuible beta 0.3.0-beta.3](https://github.com/luischidalgo/h5p-recursos-docentes/releases/download/v0.3.0-beta.3/h5p-recursos-docentes-0.3.0-beta.3.zip). No se verificaron instalación nueva en Copilot Desktop, segunda PC ni Moodle. MP4/WebM y los cues VTT se reprodujeron; el idioma del track VTT no quedó expuesto por H5P.Video. LIVE_VERIFIED=false y publish_allowed=false.
 

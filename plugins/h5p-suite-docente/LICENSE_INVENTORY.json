@@ -2,7 +2,7 @@
   "schema_version": 2,
   "scope": "public beta release license and provenance inventory",
   "distribution_status": "PUBLIC_BETA_NOTICES_INCLUDED",
-  "version": "0.3.0-beta.2",
+  "version": "0.3.0-beta.3",
   "rights_basis": {
     "project_code": "Owner expressly authorized publication of project-owned code in F05; scoped under MIT in this release.",
     "third_party": "Redistribution follows the pinned upstream license and notice for each component; this inventory is not a legal opinion."
@@ -10,7 +10,7 @@
   "items": [
     {
       "name": "H5P Copilot Docente project-owned code",
-      "version": "0.3.0-beta.2",
+      "version": "0.3.0-beta.3",
       "license": "MIT",
       "evidence": "Explicit owner authorization in F05; LICENSE_SCOPE.md defines covered project-owned paths.",
       "scope_paths": [

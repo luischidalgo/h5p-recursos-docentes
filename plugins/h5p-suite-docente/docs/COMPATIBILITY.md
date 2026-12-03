@@ -1,4 +1,4 @@
-# Compatibilidad — 0.3.0-beta.2
+# Compatibilidad — 0.3.0-beta.3
 
 ## Verificado
 
@@ -6,6 +6,10 @@
 - Runtime local portable en Windows x64, con verificaciones de integridad, preflight, build y visor loopback.
 - H5P `InteractiveBook` y el cierre de bibliotecas/versions que enumera `SUITE_CAPABILITY_MANIFEST.json`.
 - Un handoff de diseño v1.0.3 con el contrato de siete archivos, además de un paquete totalmente sintético; seis capítulos sintéticos reprodujeron interacciones, feedback/reintento, puntuación agregada, audio, MP4, WebM, VTT funcional, teclado y cuatro tamaños.
+
+## Checkout Windows
+
+- Clon Windows con core.autocrlf=true: las reglas de atributos excluyen conversión de los archivos con hashes fijados; el resultado concreto de checkout se documenta en el informe de la versión.
 
 ## No verificado
 
