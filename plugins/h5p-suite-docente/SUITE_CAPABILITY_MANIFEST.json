@@ -123,6 +123,6 @@
     "repository": "https://github.com/luischidalgo/h5p-recursos-docentes",
     "visibility": "PUBLIC",
     "branch": "main",
-    "current_release": "PENDING_VERIFICATION"
+    "current_release": "v0.3.0-beta.2"
   }
 }
