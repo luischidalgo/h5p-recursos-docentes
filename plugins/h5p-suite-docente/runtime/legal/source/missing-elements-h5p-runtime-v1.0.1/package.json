@@ -1,0 +1,60 @@
+{
+  "name": "@missing-elements/h5p-runtime",
+  "version": "1.0.1",
+  "description": "The H5P core runtime and the frame boot script that @missing-elements/h5p-offline-player loads inside its frame. GPL-3.0, kept apart from the MIT player on purpose.",
+  "license": "GPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/missing-elements/h5p-offline-player.git",
+    "directory": "packages/runtime"
+  },
+  "homepage": "https://github.com/missing-elements/h5p-offline-player/tree/main/packages/runtime#readme",
+  "bugs": {
+    "url": "https://github.com/missing-elements/h5p-offline-player/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./dist/*": "./dist/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "index.js",
+    "index.d.ts",
+    "NOTICE.md"
+  ],
+  "keywords": [
+    "h5p",
+    "h5p-core",
+    "h5p-offline-player",
+    "runtime"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "core:sync": "node scripts/sync-core.mjs",
+    "l10n": "node scripts/build-l10n.mjs",
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.test.json",
+    "test": "pnpm typecheck && vitest run",
+    "test:unit": "pnpm typecheck && vitest run",
+    "prepublishOnly": "pnpm test && pnpm build"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@zip.js/zip.js": "^2.24.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2",
+    "vitest": "^5.0.5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

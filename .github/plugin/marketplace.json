@@ -1,0 +1,14 @@
+{
+  "name": "h5p-recursos-docentes",
+  "owner": {
+    "name": "H5P Suite ESPOCH"
+  },
+  "plugins": [
+    {
+      "name": "h5p-suite-docente",
+      "description": "Beta pública para construir, validar y visualizar libros H5P Interactive Book localmente en Windows; no publica en Moodle.",
+      "version": "0.3.0-beta.2",
+      "source": "./plugins/h5p-suite-docente"
+    }
+  ]
+}

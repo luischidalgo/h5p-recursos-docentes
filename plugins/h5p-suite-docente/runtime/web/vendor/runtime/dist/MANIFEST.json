@@ -1,0 +1,83 @@
+{
+  "runtime": "1.0.1",
+  "core": {
+    "repository": "https://github.com/h5p/h5p-php-library",
+    "commit": "cb64a1f3884408487c3178e31fc140f5d45ca165",
+    "date": "2026-08-11T10:42:38Z",
+    "coreApi": "1.28"
+  },
+  "fonts": [
+    {
+      "family": "Inter",
+      "style": "normal",
+      "weight": "400",
+      "file": "inter-400.woff2"
+    },
+    {
+      "family": "Inter",
+      "style": "italic",
+      "weight": "400",
+      "file": "inter-400-italic.woff2"
+    },
+    {
+      "family": "Inter",
+      "style": "normal",
+      "weight": "600",
+      "file": "inter-600.woff2"
+    },
+    {
+      "family": "Inter",
+      "style": "italic",
+      "weight": "600",
+      "file": "inter-600-italic.woff2"
+    },
+    {
+      "family": "Inter",
+      "style": "normal",
+      "weight": "800",
+      "file": "inter-800.woff2"
+    },
+    {
+      "family": "Inter",
+      "style": "italic",
+      "weight": "800",
+      "file": "inter-800-italic.woff2"
+    },
+    {
+      "family": "Open Sans",
+      "style": "normal",
+      "weight": "400",
+      "file": "open-sans-400.woff2"
+    },
+    {
+      "family": "Open Sans",
+      "style": "italic",
+      "weight": "400",
+      "file": "open-sans-400-italic.woff2"
+    },
+    {
+      "family": "Open Sans",
+      "style": "normal",
+      "weight": "600",
+      "file": "open-sans-600.woff2"
+    },
+    {
+      "family": "Open Sans",
+      "style": "italic",
+      "weight": "600",
+      "file": "open-sans-600-italic.woff2"
+    },
+    {
+      "family": "Open Sans",
+      "style": "normal",
+      "weight": "700",
+      "file": "open-sans-700.woff2"
+    },
+    {
+      "family": "Open Sans",
+      "style": "italic",
+      "weight": "700",
+      "file": "open-sans-700-italic.woff2"
+    }
+  ]
+}

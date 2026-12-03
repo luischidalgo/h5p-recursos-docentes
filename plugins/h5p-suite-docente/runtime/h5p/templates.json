@@ -1,0 +1,448 @@
+{
+  "h5p_json": {
+    "title": "Plantilla técnica H5P sin contenido",
+    "language": "es",
+    "mainLibrary": "H5P.InteractiveBook",
+    "embedTypes": [
+      "iframe"
+    ],
+    "license": "U",
+    "defaultLanguage": "es",
+    "preloadedDependencies": [
+      {
+        "machineName": "FontAwesome",
+        "majorVersion": "4",
+        "minorVersion": "5"
+      },
+      {
+        "machineName": "jQuery.ui",
+        "majorVersion": "1",
+        "minorVersion": "10"
+      },
+      {
+        "machineName": "H5P.Components",
+        "majorVersion": "1",
+        "minorVersion": "0"
+      },
+      {
+        "machineName": "H5P.FontIcons",
+        "majorVersion": "1",
+        "minorVersion": "0"
+      },
+      {
+        "machineName": "H5P.Transition",
+        "majorVersion": "1",
+        "minorVersion": "0"
+      },
+      {
+        "machineName": "H5P.JoubelUI",
+        "majorVersion": "1",
+        "minorVersion": "3"
+      },
+      {
+        "machineName": "H5P.InteractiveBook",
+        "majorVersion": "1",
+        "minorVersion": "15"
+      },
+      {
+        "machineName": "H5P.AdvancedText",
+        "majorVersion": "1",
+        "minorVersion": "1"
+      },
+      {
+        "machineName": "H5P.Image",
+        "majorVersion": "1",
+        "minorVersion": "1"
+      },
+      {
+        "machineName": "H5P.Question",
+        "majorVersion": "1",
+        "minorVersion": "5"
+      },
+      {
+        "machineName": "H5P.MultiChoice",
+        "majorVersion": "1",
+        "minorVersion": "16"
+      },
+      {
+        "machineName": "H5P.Column",
+        "majorVersion": "1",
+        "minorVersion": "22"
+      },
+      {
+        "machineName": "H5P.Table",
+        "majorVersion": "1",
+        "minorVersion": "2"
+      },
+      {
+        "machineName": "H5P.Video",
+        "majorVersion": "1",
+        "minorVersion": "6"
+      },
+      {
+        "machineName": "H5P.Audio",
+        "majorVersion": "1",
+        "minorVersion": "5"
+      }
+    ]
+  },
+  "content_top_level": {
+    "behaviour": {
+      "baseColor": "#1768c4",
+      "defaultTableOfContents": true,
+      "progressIndicators": true,
+      "progressAuto": true,
+      "displaySummary": true,
+      "enableRetry": true
+    },
+    "read": "Leer",
+    "displayTOC": "Mostrar &#039;Tabla de contenidos&#039;",
+    "hideTOC": "Ocultar &#039;Tabla de contenidos&#039;",
+    "nextPage": "Página siguiente",
+    "previousPage": "Página anterior",
+    "chapterCompleted": "¡Página completada!",
+    "partCompleted": "@pages de @total completadas",
+    "incompleteChapter": "Página incompleta",
+    "navigateToTop": "Navegar a la parte superior",
+    "markAsFinished": "He terminado esta página",
+    "fullscreen": "Pantalla completa",
+    "exitFullscreen": "Salir de pantalla completa",
+    "bookProgressSubtext": "@count de @total páginas",
+    "interactionsProgressSubtext": "@count de @total interacciones",
+    "submitReport": "Enviar Informe",
+    "restartLabel": "Reiniciar",
+    "summaryHeader": "Resumen",
+    "allInteractions": "Todas las interacciones",
+    "unansweredInteractions": "Interacciones no respondidas",
+    "scoreText": "@score / @maxscore",
+    "leftOutOfTotalCompleted": "@left de @max interacciones completadas",
+    "noInteractions": "Sin interacciones",
+    "score": "Puntaje",
+    "summaryAndSubmit": "Resumen y envío",
+    "noChapterInteractionBoldText": "No has interactuado con ninguna página.",
+    "noChapterInteractionText": "Tienes que interactuar con al menos una página para poder ver el resumen.",
+    "yourAnswersAreSubmittedForReview": "¡Se han enviado tus respuestas para revisión!",
+    "bookProgress": "Progreso del libro",
+    "interactionsProgress": "Progreso de interacciones",
+    "totalScoreLabel": "Puntaje total",
+    "a11y": {
+      "progress": "Página @page de @total.",
+      "menu": "Alternar menú de navegación"
+    },
+    "page": "Página",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "showCoverPage": false
+  },
+  "column_template": {
+    "params": {
+      "content": []
+    },
+    "library": "H5P.Column 1.22",
+    "subContentId": "00000000-0000-5000-8000-000000000000",
+    "metadata": {
+      "contentType": "Column",
+      "license": "U",
+      "title": "Plantilla técnica"
+    }
+  },
+  "component_templates": {
+    "H5P.AdvancedText": {
+      "library": "H5P.AdvancedText 1.1",
+      "params": {
+        "text": "<p></p>"
+      },
+      "subContentId": "00000000-0000-5000-8000-000000000000",
+      "metadata": {
+        "contentType": "AdvancedText",
+        "license": "U",
+        "title": "Plantilla técnica"
+      }
+    },
+    "H5P.MultiChoice": {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "Pregunta sintética",
+        "answers": [
+          {
+            "text": "Opción A",
+            "correct": true
+          },
+          {
+            "text": "Opción B",
+            "correct": false
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Comprobar",
+          "submitAnswerButton": "Enviar",
+          "showSolutionButton": "Mostrar solución",
+          "tryAgainButton": "Intentar de nuevo",
+          "tipsLabel": "Mostrar pista",
+          "scoreBarLabel": "Has conseguido :num de un total de :total puntos",
+          "tipAvailable": "Pista disponible",
+          "feedbackAvailable": "Retroalimentación disponible",
+          "readFeedback": "Leer retroalimentación",
+          "wrongAnswer": "Respuesta incorrecta",
+          "correctAnswer": "Respuesta correcta",
+          "shouldCheck": "Debería haber sido marcada",
+          "shouldNotCheck": "No debería haber sido marcada",
+          "noInput": "Por favor responde antes de ver la solución",
+          "a11yCheck": "Revisa tus respuestas. Las respuestas se marcarán como correcta, incorrecta o sin contestar.",
+          "a11yShowSolution": "Mostrar la solución. La tarea se calificará con su solución correcta.",
+          "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo."
+        },
+        "behaviour": {
+          "type": "single",
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "randomAnswers": false
+        }
+      },
+      "subContentId": "00000000-0000-5000-8000-000000000000",
+      "metadata": {
+        "contentType": "MultiChoice",
+        "license": "U",
+        "title": "Plantilla técnica"
+      }
+    },
+    "H5P.Image": {
+      "library": "H5P.Image 1.1",
+      "params": {
+        "file": {
+          "path": "images/synthetic.png",
+          "mime": "image/png",
+          "copyright": {
+            "license": "U"
+          }
+        },
+        "alt": "Imagen sintética de prueba",
+        "decorative": false,
+        "contentName": "Imagen sintética"
+      },
+      "subContentId": "00000000-0000-5000-8000-000000000000",
+      "metadata": {
+        "contentType": "Image",
+        "license": "U",
+        "title": "Plantilla técnica"
+      }
+    },
+    "H5P.Video": {
+      "library": "H5P.Video 1.6",
+      "params": {
+        "sources": [
+          {
+            "path": "videos/synthetic.mp4",
+            "mime": "video/mp4",
+            "copyright": {
+              "license": "U"
+            }
+          }
+        ],
+        "visuals": {
+          "controls": true,
+          "fit": true,
+          "poster": {
+            "path": "images/mecanismos_regulacion_v2.png",
+            "mime": "image/png"
+          }
+        },
+        "playback": {
+          "autoplay": false,
+          "loop": false
+        },
+        "l10n": {
+          "name": "Video",
+          "loading": "Video player loading...",
+          "noPlayers": "Found no video players that supports the given video format.",
+          "noSources": "Video is missing sources.",
+          "aborted": "Media playback has been aborted.",
+          "networkFailure": "Network failure.",
+          "cannotDecode": "Unable to decode media.",
+          "formatNotSupported": "Video format not supported.",
+          "mediaEncrypted": "Media encrypted.",
+          "unknownError": "Unknown error.",
+          "invalidYtId": "Invalid YouTube ID.",
+          "unknownYtId": "Unable to find video with the given YouTube ID.",
+          "restrictedYt": "The owner of this video does not allow it to be embedded."
+        },
+        "a11y": [
+          {
+            "label": "Subtítulos",
+            "kind": "captions",
+            "srcLang": "es",
+            "track": {
+              "path": "subtitles/synthetic.vtt",
+              "mime": "text/vtt"
+            }
+          }
+        ]
+      },
+      "subContentId": "00000000-0000-5000-8000-000000000000",
+      "metadata": {
+        "contentType": "Video",
+        "license": "U",
+        "title": "Plantilla técnica"
+      }
+    },
+    "H5P.Table": {
+      "library": "H5P.Table 1.2",
+      "params": {
+        "text": "<table><thead><tr><th>Dato</th></tr></thead><tbody><tr><td>Sintético</td></tr></tbody></table>"
+      },
+      "subContentId": "00000000-0000-5000-8000-000000000000",
+      "metadata": {
+        "contentType": "Table",
+        "license": "U",
+        "title": "Plantilla técnica"
+      }
+    },
+    "H5P.Audio": {
+      "params": {
+        "playerMode": "full",
+        "fitToWrapper": false,
+        "controls": true,
+        "autoplay": false,
+        "playAudio": "Reproducir audio",
+        "pauseAudio": "Pausar audio",
+        "contentName": "Audio sintético",
+        "audioNotSupported": "Tu navegador no es capaz de reproducir este audio",
+        "files": [
+          {
+            "path": "audio/synthetic.mp3",
+            "mime": "audio/mpeg",
+            "copyright": {
+              "license": "U"
+            }
+          }
+        ]
+      },
+      "library": "H5P.Audio 1.5",
+      "metadata": {
+        "contentType": "Audio",
+        "license": "U",
+        "title": "Plantilla técnica"
+      },
+      "subContentId": "00000000-0000-5000-8000-000000000000"
+    },
+    "H5P.Blanks": {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "text": "Complete la frase.",
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "showSolutions": "Mostrar solución",
+        "tryAgain": "Intentar de nuevo",
+        "checkAnswer": "Comprobar",
+        "submitAnswer": "Enviar",
+        "notFilledOut": "Por favor, completa todos los huecos para poder ver la solución",
+        "answerIsCorrect": "&#039;:ans&#039; es correcta",
+        "answerIsWrong": "&#039;:ans&#039; es incorrecta",
+        "answeredCorrectly": "Contestado correctamente",
+        "answeredIncorrectly": "Contestado incorrectamente",
+        "solutionLabel": "Respuesta correcta:",
+        "inputLabel": "Hueco @num de @total",
+        "inputHasTipLabel": "Pista disponible",
+        "tipLabel": "Pista",
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "autoCheck": false,
+          "caseSensitive": true,
+          "showSolutionsRequiresInput": true,
+          "separateLines": false,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "acceptSpellingErrors": false
+        },
+        "scoreBarLabel": "Has conseguido :num de un total de :total puntos",
+        "a11yCheck": "Comprobar las respuestas. Las respuestas serán marcadas como correcta, incorrectas o sin contestar.",
+        "a11yShowSolution": "Mostrar la solución. La tarea se marcará con su solución correcta.",
+        "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
+        "a11yCheckingModeHeader": "Modo de Comprobación",
+        "confirmCheck": {
+          "header": "¿ Terminar ?",
+          "body": "¿Está seguro que desea terminar ?",
+          "cancelLabel": "Cancelar",
+          "confirmLabel": "Terminar"
+        },
+        "confirmRetry": {
+          "header": "¿Intentar de nuevo?",
+          "body": "¿Seguro que quieres volver a intentarlo?",
+          "cancelLabel": "Cancelar",
+          "confirmLabel": "Confirmar"
+        },
+        "questions": [
+          "La respuesta es *sintética*."
+        ]
+      },
+      "library": "H5P.Blanks 1.14",
+      "metadata": {
+        "contentType": "Blanks",
+        "license": "U",
+        "title": "Plantilla técnica"
+      },
+      "subContentId": "00000000-0000-5000-8000-000000000000"
+    },
+    "H5P.TrueFalse": {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "correct": "true",
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false
+        },
+        "l10n": {
+          "trueText": "Verdadero",
+          "falseText": "Falso",
+          "score": "Has obtenido @score de un total de @total puntos",
+          "checkAnswer": "Comprobar",
+          "submitAnswer": "Enviar",
+          "showSolutionButton": "Mostrar solución",
+          "tryAgain": "Intentar de nuevo",
+          "wrongAnswerMessage": "Respuesta incorrecta",
+          "correctAnswerMessage": "Respuesta correcta",
+          "scoreBarLabel": "Has conseguido :num de un total de :total puntos",
+          "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
+          "a11yShowSolution": "Mostrar la solución. La tarea se marcará con su solución correcta.",
+          "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo."
+        },
+        "confirmCheck": {
+          "header": "¿Terminar?",
+          "body": "¿Seguro que quieres terminar?",
+          "cancelLabel": "Cancelar",
+          "confirmLabel": "Terminar"
+        },
+        "confirmRetry": {
+          "header": "¿Intentar de nuevo?",
+          "body": "¿Seguro que quieres volver a intentarlo?",
+          "cancelLabel": "Cancelar",
+          "confirmLabel": "Confirmar"
+        },
+        "question": "Afirmación sintética"
+      },
+      "library": "H5P.TrueFalse 1.8",
+      "metadata": {
+        "contentType": "TrueFalse",
+        "license": "U",
+        "title": "Plantilla técnica"
+      },
+      "subContentId": "00000000-0000-5000-8000-000000000000"
+    }
+  },
+  "donor_sha256": "d2b22843127d4d205b47a09b8caa1e2f11d1e3d81ae27a8c08c19b58951f66c5",
+  "raw_donor_content_included": false
+}

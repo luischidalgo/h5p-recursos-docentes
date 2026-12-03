@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="no-referrer">
+  <title>Visor local H5P</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="player-topbar">
+    <span class="brand" aria-hidden="true">H5P</span>
+    <p class="content-type" aria-label="Tipo de contenido">
+      <span id="content-type">Actividad H5P</span>
+    </p>
+  </header>
+  <main class="player-main">
+    <p id="player-status" class="player-status" role="status" aria-live="polite">Cargando la actividad H5P…</p>
+    <section class="player-container" aria-label="Actividad H5P">
+      <h5p-player id="h5p-player" libraries="pack" untrusted resume="off" preload="none"></h5p-player>
+    </section>
+  </main>
+  <footer class="player-footer">Vista local de revisión · sin conexión Moodle · sin envío de resultados</footer>
+</body>
+</html>

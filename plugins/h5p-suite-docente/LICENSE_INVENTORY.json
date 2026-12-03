@@ -1,0 +1,392 @@
+{
+  "schema_version": 2,
+  "scope": "public beta release license and provenance inventory",
+  "distribution_status": "PUBLIC_BETA_NOTICES_INCLUDED",
+  "version": "0.3.0-beta.2",
+  "rights_basis": {
+    "project_code": "Owner expressly authorized publication of project-owned code in F05; scoped under MIT in this release.",
+    "third_party": "Redistribution follows the pinned upstream license and notice for each component; this inventory is not a legal opinion."
+  },
+  "items": [
+    {
+      "name": "H5P Copilot Docente project-owned code",
+      "version": "0.3.0-beta.2",
+      "license": "MIT",
+      "evidence": "Explicit owner authorization in F05; LICENSE_SCOPE.md defines covered project-owned paths.",
+      "scope_paths": [
+        "plugins/h5p-suite-docente/runtime/app/**",
+        "plugins/h5p-suite-docente/runtime/entrypoints/**",
+        "plugins/h5p-suite-docente/skills/**",
+        "project-authored plugin descriptors and documentation"
+      ],
+      "excluded_paths": [
+        "plugins/h5p-suite-docente/runtime/web/vendor/**",
+        "plugins/h5p-suite-docente/runtime/h5p/libraries/**",
+        "plugins/h5p-suite-docente/runtime/python/**",
+        "plugins/h5p-suite-docente/runtime/legal/**",
+        "plugins/h5p-suite-docente/runtime/licenses/**"
+      ]
+    },
+    {
+      "name": "@missing-elements/h5p-runtime",
+      "version": "1.0.1",
+      "license": "GPL-3.0-only",
+      "source_commit": "933893541fa5936ed30fbdd3e2335adfd5b31fa0",
+      "source_archive": "plugins/h5p-suite-docente/runtime/legal/sources/h5p-toolkit-950f1521a52e57807c655cdab75b117192466667.tar.gz",
+      "corresponding_source": "plugins/h5p-suite-docente/runtime/legal/source/missing-elements-h5p-runtime-v1.0.1/",
+      "source_and_dist_match": "PASS_EXACT_NPM_DIST_FILES"
+    },
+    {
+      "name": "H5P core",
+      "version": "cb64a1f3884408487c3178e31fc140f5d45ca165",
+      "license": "GPL-3.0",
+      "source_archive": "plugins/h5p-suite-docente/runtime/legal/sources/h5p-php-library-cb64a1f3884408487c3178e31fc140f5d45ca165.tar.gz",
+      "source_archive_sha256": "05422e5c535cb53cc0388569496cf2c9e90e9c67679ad05e908ed16ee804c1c7",
+      "notice": "plugins/h5p-suite-docente/runtime/licenses/runtime-NOTICE.md"
+    },
+    {
+      "name": "@missing-elements/h5p-offline-player",
+      "version": "1.6.0",
+      "license": "MIT",
+      "source_repository": "https://github.com/missing-elements/h5p-toolkit",
+      "source_archive": "plugins/h5p-suite-docente/runtime/legal/sources/h5p-toolkit-950f1521a52e57807c655cdab75b117192466667.tar.gz",
+      "notice": "plugins/h5p-suite-docente/runtime/licenses/player-NOTICE.md",
+      "source_and_dist_match": "PASS_EXACT_NPM_DIST_FILES"
+    },
+    {
+      "name": "zip.js",
+      "version": "2.24.0",
+      "license": "BSD-3-Clause",
+      "source_archive": "plugins/h5p-suite-docente/runtime/legal/sources/zip.js-2.24.0.tgz",
+      "notice": "plugins/h5p-suite-docente/runtime/licenses/zipjs-LICENSE.txt"
+    },
+    {
+      "name": "Python embeddable",
+      "version": "3.12.10",
+      "license": "Python Software Foundation License Version 2",
+      "archive_sha256": "4acbed6dd1c744b0376e3b1cf57ce906f9dc9e95e68824584c8099a63025a3c3",
+      "license_file": "plugins/h5p-suite-docente/runtime/python/LICENSE.txt",
+      "sigstore": "archive digest matches supplied statement; full Sigstore signature verification not performed"
+    },
+    {
+      "name": "Inter and Open Sans fonts",
+      "version": "bundled",
+      "license": "SIL Open Font License 1.1",
+      "notice_paths": [
+        "plugins/h5p-suite-docente/runtime/web/vendor/runtime/dist/fonts/Inter-LICENSE.txt",
+        "plugins/h5p-suite-docente/runtime/web/vendor/runtime/dist/fonts/OpenSans-OFL.txt"
+      ]
+    },
+    {
+      "name": "FontAwesome H5P library files",
+      "version": "4.5.4 wrapper; CSS 4.5.0; font separately OFL",
+      "license": "MIT for CSS; SIL OFL 1.1 for font",
+      "notice_paths": [
+        "plugins/h5p-suite-docente/runtime/h5p/libraries/files/FontAwesome-4.5/LICENSE-MIT.txt",
+        "plugins/h5p-suite-docente/runtime/h5p/libraries/files/FontAwesome-4.5/FontAwesome-OFL.txt"
+      ]
+    },
+    {
+      "name": "H5P embedded active library archives",
+      "version": "18 pinned archives",
+      "license": "17 MIT; 1 public domain (per upstream catalog)",
+      "package": "@missing-elements/h5p-libraries@1.1.0",
+      "package_sha256": "1b3b222dc8dbcb0aaf002e06e7ecb9314eb4be69b45fb261ac039eb683aab08f",
+      "package_archive_match": "PASS_EXACT_BYTES_18_OF_18",
+      "license_catalog": "plugins/h5p-suite-docente/runtime/licenses/libraries-libraries.txt",
+      "package_license": "plugins/h5p-suite-docente/runtime/licenses/libraries-LICENSE.txt",
+      "active_libraries": [
+        {
+          "machine_name": "FontAwesome",
+          "version": "4.5.4",
+          "catalog_entry": "FontAwesome-4.5  4.5.4  MIT (library.json)  — Dave Gandy",
+          "archive": "runtime/h5p/libraries/parts/FontAwesome-4.5.h5p",
+          "archive_sha256": "c053c49db02886d6d5219300af7c73960d3280c320ba714a22cf3ecdfc91b0ff"
+        },
+        {
+          "machine_name": "H5P.AdvancedText",
+          "version": "1.1.14",
+          "catalog_entry": "H5P.AdvancedText-1.1  1.1.14  MIT (README of github.com/h5p/h5p-advanced-text)  — Joubel",
+          "archive": "runtime/h5p/libraries/parts/H5P.AdvancedText-1.1.h5p",
+          "archive_sha256": "7fdbfa03bae3cc1fc7375438b015f3d745339444dc09a3a43f47de23209e4311"
+        },
+        {
+          "machine_name": "H5P.Audio",
+          "version": "1.5.29",
+          "catalog_entry": "H5P.Audio-1.5  1.5.29  MIT (README of github.com/h5p/h5p-audio)  — Joubel",
+          "archive": "runtime/h5p/libraries/parts/H5P.Audio-1.5.h5p",
+          "archive_sha256": "b32a2ddeffc7a4c8d707331d2927d1fe48b8dca58d637dcb227a6db1dfa9a6a8"
+        },
+        {
+          "machine_name": "H5P.Blanks",
+          "version": "1.14.37",
+          "catalog_entry": "H5P.Blanks-1.14  1.14.37  MIT (library.json)  — Joubel",
+          "archive": "runtime/h5p/libraries/parts/H5P.Blanks-1.14.h5p",
+          "archive_sha256": "908af349958393e324d49dd019aa98be4ede9a03e06f144126313b6eea17fdfa"
+        },
+        {
+          "machine_name": "H5P.Column",
+          "version": "1.22.0",
+          "catalog_entry": "H5P.Column-1.22  1.22.0  MIT (library.json)  — Joubel",
+          "archive": "runtime/h5p/libraries/parts/H5P.Column-1.22.h5p",
+          "archive_sha256": "c1d0832a3edf5fb39e35a04b4a39866192afaabe2e76ad841e3eb830a993f5ac"
+        },
+        {
+          "machine_name": "H5P.Components",
+          "version": "1.0.101",
+          "catalog_entry": "H5P.Components-1.0  1.0.101  MIT (library.json)  — H5P Group",
+          "archive": "runtime/h5p/libraries/parts/H5P.Components-1.0.h5p",
+          "archive_sha256": "48f739c78344e8f907e0468bfacb90e70e66532d4c181dcdb81522dd7e51f7b3"
+        },
+        {
+          "machine_name": "H5P.FontIcons",
+          "version": "1.0.6",
+          "catalog_entry": "H5P.FontIcons-1.0  1.0.6  MIT (README of github.com/h5p/h5p-font-icons)  — Joubel",
+          "archive": "runtime/h5p/libraries/parts/H5P.FontIcons-1.0.h5p",
+          "archive_sha256": "07180c5bcef3b0e8ace16b5d4d631ef3a2fe7ebf6d557f06a9209191fcc601a4"
+        },
+        {
+          "machine_name": "H5P.Image",
+          "version": "1.1.33",
+          "catalog_entry": "H5P.Image-1.1  1.1.33  MIT (README of github.com/h5p/h5p-image)  — Joubel",
+          "archive": "runtime/h5p/libraries/parts/H5P.Image-1.1.h5p",
+          "archive_sha256": "2a5e81e1c26d18fdd3e62d3f5b8fb428ad6f7741db3868117d89aa29cad85388"
+        },
+        {
+          "machine_name": "H5P.InteractiveBook",
+          "version": "1.15.1",
+          "catalog_entry": "H5P.InteractiveBook-1.15  1.15.1  MIT (library.json)  — Joubel",
+          "archive": "runtime/h5p/libraries/parts/H5P.InteractiveBook-1.15.h5p",
+          "archive_sha256": "b60cbf3badcecd40596ffc4774ee2c3f932c9f46fcb24c3b21e80e8a658e999b"
+        },
+        {
+          "machine_name": "H5P.JoubelUI",
+          "version": "1.3.45",
+          "catalog_entry": "H5P.JoubelUI-1.3  1.3.45  MIT (README of github.com/h5p/h5p-joubel-ui)  — Joubel",
+          "archive": "runtime/h5p/libraries/parts/H5P.JoubelUI-1.3.h5p",
+          "archive_sha256": "52861bd86365510721d1c3bde4abb77502a83131dc1b674201914261edac0066"
+        },
+        {
+          "machine_name": "H5P.MultiChoice",
+          "version": "1.16.27",
+          "catalog_entry": "H5P.MultiChoice-1.16  1.16.27  MIT (library.json)  — Joubel",
+          "archive": "runtime/h5p/libraries/parts/H5P.MultiChoice-1.16.h5p",
+          "archive_sha256": "b5e941f7e0d44cf124bd02ab6c6d601c169baeac939b824614ffa1b36f0c1901"
+        },
+        {
+          "machine_name": "H5P.Question",
+          "version": "1.5.53",
+          "catalog_entry": "H5P.Question-1.5  1.5.53  MIT (library.json)  — Joubel",
+          "archive": "runtime/h5p/libraries/parts/H5P.Question-1.5.h5p",
+          "archive_sha256": "370ca530732e34f323ef2670ecda08e5dc7fc91b67d5674a26e2dd430ae5c974"
+        },
+        {
+          "machine_name": "H5P.Table",
+          "version": "1.2.8",
+          "catalog_entry": "H5P.Table-1.2  1.2.8  MIT (README of github.com/h5p/h5p-table)  — Joubel",
+          "archive": "runtime/h5p/libraries/parts/H5P.Table-1.2.h5p",
+          "archive_sha256": "17e305c2a3ba0ce7ed4a487d3af6ac2fddae649959ebea222ae5524f403d3ed2"
+        },
+        {
+          "machine_name": "H5P.TextUtilities",
+          "version": "1.3.0",
+          "catalog_entry": "H5P.TextUtilities-1.3  1.3.0  pd (library.json)  — Oliver Tacke",
+          "archive": "runtime/h5p/libraries/parts/H5P.TextUtilities-1.3.h5p",
+          "archive_sha256": "fda63187d935e3c7af141dc376947472736078951bfe6cfc77abc9d8c0b7ce43"
+        },
+        {
+          "machine_name": "H5P.Transition",
+          "version": "1.0.4",
+          "catalog_entry": "H5P.Transition-1.0  1.0.4  MIT (library.json)  — Joubel",
+          "archive": "runtime/h5p/libraries/parts/H5P.Transition-1.0.h5p",
+          "archive_sha256": "9786aaeeb2fa1b84c4fcd726e7b4c54ee46eb9f096ade34ca726a285dd90eb77"
+        },
+        {
+          "machine_name": "H5P.TrueFalse",
+          "version": "1.8.21",
+          "catalog_entry": "H5P.TrueFalse-1.8  1.8.21  MIT (library.json)  — Joubel",
+          "archive": "runtime/h5p/libraries/parts/H5P.TrueFalse-1.8.h5p",
+          "archive_sha256": "7a59ad336d19bd4d5b7cd1b2d5a45c1d317bb293cd9cc7777d5cd6d17c03fe93"
+        },
+        {
+          "machine_name": "H5P.Video",
+          "version": "1.6.79",
+          "catalog_entry": "H5P.Video-1.6  1.6.79  MIT (library.json)  — Joubel",
+          "archive": "runtime/h5p/libraries/parts/H5P.Video-1.6.h5p",
+          "archive_sha256": "1dfae7136cdba536a9c469c9f0882c0f3e5f8c6a87d578936f35405f751c9e66"
+        },
+        {
+          "machine_name": "jQuery.ui",
+          "version": "1.10.22",
+          "catalog_entry": "jQuery.ui-1.10  1.10.22  MIT (library.json)  — Jupiter",
+          "archive": "runtime/h5p/libraries/parts/jQuery.ui-1.10.h5p",
+          "archive_sha256": "7de788d833a21e6963ca533cc80d8b971b2182378bb376b25244547487f6331b"
+        }
+      ]
+    },
+    {
+      "name": "h5p-toolkit source bundle included for corresponding source",
+      "version": "repository snapshot 950f1521a52e57807c655cdab75b117192466667",
+      "license": "multiple; per-file/package and H5P library license catalog",
+      "source_archive": "runtime/legal/sources/h5p-toolkit-950f1521a52e57807c655cdab75b117192466667.tar.gz",
+      "source_archive_sha256": "e525d5955e8e4cec93c1affaf35187439a76728be51f7870683a05afcebf4a69",
+      "scope_note": "The source snapshot includes the upstream libraries source package and more library parts than the 18 active runtime archives. Its original packages/libraries/LICENSE and packages/libraries/libraries.txt are inside the archive; the matching catalog copy is runtime/licenses/libraries-libraries.txt. Only the 18 SBOM-listed archives are loaded by this plugin."
+    },
+    {
+      "name": "MPL-2.0 components in upstream source snapshot only",
+      "license": "MPL-2.0",
+      "components": "Upstream source package entries identified in libraries-libraries.txt; not in the plugin active 18-library closure.",
+      "license_text_url": "https://www.mozilla.org/en-US/MPL/2.0/",
+      "notice": "runtime/licenses/libraries-LICENSE.txt; packages/libraries/LICENSE and libraries.txt inside pinned upstream source bundle"
+    }
+  ],
+  "limitations": [
+    "No clean-machine install nor second-PC test was performed.",
+    "GitHub Copilot Desktop marketplace installation awaits the teacher confirmation in the application.",
+    "Moodle import, score persistence and institutional compatibility were not tested.",
+    "The H5P.Video 1.6 player exposes active VTT cues but the browser DOM did not retain the source-language attribute; see report.",
+    "Python archive Sigstore signature was not fully verified; archive/license/hash are documented.",
+    "This inventory is evidence about the pinned plugin package only, not Moodle global library installation.",
+    "The pinned upstream h5p-toolkit source tar includes its broader libraries source package; the original package license and libraries.txt are preserved. The runtime loads only the 18 separately listed active archives.",
+    "MPL-2.0 official license location is recorded in THIRD_PARTY_NOTICES.md; the source bundle includes its component metadata and corresponding source."
+  ],
+  "h5p_library_pack": {
+    "source_package": "@missing-elements/h5p-libraries@1.1.0",
+    "source_package_sha256": "1b3b222dc8dbcb0aaf002e06e7ecb9314eb4be69b45fb261ac039eb683aab08f",
+    "included_active_archive_count": 18,
+    "active_source_bytes_match": "PASS_EXACT_BYTES_18_OF_18",
+    "active_license_summary": {
+      "MIT": 17,
+      "public_domain": 1,
+      "source": "pinned package library catalog matched exact active machine names and patch versions"
+    },
+    "active_libraries": [
+      {
+        "machine_name": "FontAwesome",
+        "version": "4.5.4",
+        "catalog_entry": "FontAwesome-4.5  4.5.4  MIT (library.json)  — Dave Gandy",
+        "archive": "runtime/h5p/libraries/parts/FontAwesome-4.5.h5p",
+        "archive_sha256": "c053c49db02886d6d5219300af7c73960d3280c320ba714a22cf3ecdfc91b0ff"
+      },
+      {
+        "machine_name": "H5P.AdvancedText",
+        "version": "1.1.14",
+        "catalog_entry": "H5P.AdvancedText-1.1  1.1.14  MIT (README of github.com/h5p/h5p-advanced-text)  — Joubel",
+        "archive": "runtime/h5p/libraries/parts/H5P.AdvancedText-1.1.h5p",
+        "archive_sha256": "7fdbfa03bae3cc1fc7375438b015f3d745339444dc09a3a43f47de23209e4311"
+      },
+      {
+        "machine_name": "H5P.Audio",
+        "version": "1.5.29",
+        "catalog_entry": "H5P.Audio-1.5  1.5.29  MIT (README of github.com/h5p/h5p-audio)  — Joubel",
+        "archive": "runtime/h5p/libraries/parts/H5P.Audio-1.5.h5p",
+        "archive_sha256": "b32a2ddeffc7a4c8d707331d2927d1fe48b8dca58d637dcb227a6db1dfa9a6a8"
+      },
+      {
+        "machine_name": "H5P.Blanks",
+        "version": "1.14.37",
+        "catalog_entry": "H5P.Blanks-1.14  1.14.37  MIT (library.json)  — Joubel",
+        "archive": "runtime/h5p/libraries/parts/H5P.Blanks-1.14.h5p",
+        "archive_sha256": "908af349958393e324d49dd019aa98be4ede9a03e06f144126313b6eea17fdfa"
+      },
+      {
+        "machine_name": "H5P.Column",
+        "version": "1.22.0",
+        "catalog_entry": "H5P.Column-1.22  1.22.0  MIT (library.json)  — Joubel",
+        "archive": "runtime/h5p/libraries/parts/H5P.Column-1.22.h5p",
+        "archive_sha256": "c1d0832a3edf5fb39e35a04b4a39866192afaabe2e76ad841e3eb830a993f5ac"
+      },
+      {
+        "machine_name": "H5P.Components",
+        "version": "1.0.101",
+        "catalog_entry": "H5P.Components-1.0  1.0.101  MIT (library.json)  — H5P Group",
+        "archive": "runtime/h5p/libraries/parts/H5P.Components-1.0.h5p",
+        "archive_sha256": "48f739c78344e8f907e0468bfacb90e70e66532d4c181dcdb81522dd7e51f7b3"
+      },
+      {
+        "machine_name": "H5P.FontIcons",
+        "version": "1.0.6",
+        "catalog_entry": "H5P.FontIcons-1.0  1.0.6  MIT (README of github.com/h5p/h5p-font-icons)  — Joubel",
+        "archive": "runtime/h5p/libraries/parts/H5P.FontIcons-1.0.h5p",
+        "archive_sha256": "07180c5bcef3b0e8ace16b5d4d631ef3a2fe7ebf6d557f06a9209191fcc601a4"
+      },
+      {
+        "machine_name": "H5P.Image",
+        "version": "1.1.33",
+        "catalog_entry": "H5P.Image-1.1  1.1.33  MIT (README of github.com/h5p/h5p-image)  — Joubel",
+        "archive": "runtime/h5p/libraries/parts/H5P.Image-1.1.h5p",
+        "archive_sha256": "2a5e81e1c26d18fdd3e62d3f5b8fb428ad6f7741db3868117d89aa29cad85388"
+      },
+      {
+        "machine_name": "H5P.InteractiveBook",
+        "version": "1.15.1",
+        "catalog_entry": "H5P.InteractiveBook-1.15  1.15.1  MIT (library.json)  — Joubel",
+        "archive": "runtime/h5p/libraries/parts/H5P.InteractiveBook-1.15.h5p",
+        "archive_sha256": "b60cbf3badcecd40596ffc4774ee2c3f932c9f46fcb24c3b21e80e8a658e999b"
+      },
+      {
+        "machine_name": "H5P.JoubelUI",
+        "version": "1.3.45",
+        "catalog_entry": "H5P.JoubelUI-1.3  1.3.45  MIT (README of github.com/h5p/h5p-joubel-ui)  — Joubel",
+        "archive": "runtime/h5p/libraries/parts/H5P.JoubelUI-1.3.h5p",
+        "archive_sha256": "52861bd86365510721d1c3bde4abb77502a83131dc1b674201914261edac0066"
+      },
+      {
+        "machine_name": "H5P.MultiChoice",
+        "version": "1.16.27",
+        "catalog_entry": "H5P.MultiChoice-1.16  1.16.27  MIT (library.json)  — Joubel",
+        "archive": "runtime/h5p/libraries/parts/H5P.MultiChoice-1.16.h5p",
+        "archive_sha256": "b5e941f7e0d44cf124bd02ab6c6d601c169baeac939b824614ffa1b36f0c1901"
+      },
+      {
+        "machine_name": "H5P.Question",
+        "version": "1.5.53",
+        "catalog_entry": "H5P.Question-1.5  1.5.53  MIT (library.json)  — Joubel",
+        "archive": "runtime/h5p/libraries/parts/H5P.Question-1.5.h5p",
+        "archive_sha256": "370ca530732e34f323ef2670ecda08e5dc7fc91b67d5674a26e2dd430ae5c974"
+      },
+      {
+        "machine_name": "H5P.Table",
+        "version": "1.2.8",
+        "catalog_entry": "H5P.Table-1.2  1.2.8  MIT (README of github.com/h5p/h5p-table)  — Joubel",
+        "archive": "runtime/h5p/libraries/parts/H5P.Table-1.2.h5p",
+        "archive_sha256": "17e305c2a3ba0ce7ed4a487d3af6ac2fddae649959ebea222ae5524f403d3ed2"
+      },
+      {
+        "machine_name": "H5P.TextUtilities",
+        "version": "1.3.0",
+        "catalog_entry": "H5P.TextUtilities-1.3  1.3.0  pd (library.json)  — Oliver Tacke",
+        "archive": "runtime/h5p/libraries/parts/H5P.TextUtilities-1.3.h5p",
+        "archive_sha256": "fda63187d935e3c7af141dc376947472736078951bfe6cfc77abc9d8c0b7ce43"
+      },
+      {
+        "machine_name": "H5P.Transition",
+        "version": "1.0.4",
+        "catalog_entry": "H5P.Transition-1.0  1.0.4  MIT (library.json)  — Joubel",
+        "archive": "runtime/h5p/libraries/parts/H5P.Transition-1.0.h5p",
+        "archive_sha256": "9786aaeeb2fa1b84c4fcd726e7b4c54ee46eb9f096ade34ca726a285dd90eb77"
+      },
+      {
+        "machine_name": "H5P.TrueFalse",
+        "version": "1.8.21",
+        "catalog_entry": "H5P.TrueFalse-1.8  1.8.21  MIT (library.json)  — Joubel",
+        "archive": "runtime/h5p/libraries/parts/H5P.TrueFalse-1.8.h5p",
+        "archive_sha256": "7a59ad336d19bd4d5b7cd1b2d5a45c1d317bb293cd9cc7777d5cd6d17c03fe93"
+      },
+      {
+        "machine_name": "H5P.Video",
+        "version": "1.6.79",
+        "catalog_entry": "H5P.Video-1.6  1.6.79  MIT (library.json)  — Joubel",
+        "archive": "runtime/h5p/libraries/parts/H5P.Video-1.6.h5p",
+        "archive_sha256": "1dfae7136cdba536a9c469c9f0882c0f3e5f8c6a87d578936f35405f751c9e66"
+      },
+      {
+        "machine_name": "jQuery.ui",
+        "version": "1.10.22",
+        "catalog_entry": "jQuery.ui-1.10  1.10.22  MIT (library.json)  — Jupiter",
+        "archive": "runtime/h5p/libraries/parts/jQuery.ui-1.10.h5p",
+        "archive_sha256": "7de788d833a21e6963ca533cc80d8b971b2182378bb376b25244547487f6331b"
+      }
+    ]
+  }
+}

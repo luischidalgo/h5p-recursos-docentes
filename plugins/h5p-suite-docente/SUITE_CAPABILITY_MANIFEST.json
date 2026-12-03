@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "suite_id": "h5p-copilot-docente-espoch",
+  "interface_version": "1.0",
+  "plugin_version": "0.3.0-beta.2",
+  "status": "PUBLIC_BETA",
+  "repository": "https://github.com/luischidalgo/h5p-recursos-docentes",
+  "plugin_path": "plugins/h5p-suite-docente/",
+  "execution_scope": "local_windows_user",
+  "platform": {
+    "clean_windows_tested": false,
+    "verified": "Windows x64 local isolated staging; clean-machine test not performed"
+  },
+  "source": {
+    "mode": "source code and selected artifacts copied; no runtime dependency on source repository",
+    "commit": "23cab61383a34f599fa76a2f7ffd70a148e52f07",
+    "suite": "H5P Suite ESPOCH"
+  },
+  "design_contract": {
+    "version": "0.4.3",
+    "real_chatagent_handoff_tested": true,
+    "files": [
+      "MANIFEST_DISENO.json",
+      "GUION_PEDAGOGICO.md",
+      "SOURCE_LEDGER.json",
+      "ACTIVIDADES.json",
+      "RECURSOS.json",
+      "QA_DISENO.json",
+      "INSTRUCCIONES_CODEX.md"
+    ],
+    "assets_archive_optional": "assets/ASSET_MANIFEST.json"
+  },
+  "container": "H5P.InteractiveBook",
+  "supported_components": [
+    {
+      "version": "1.1.14",
+      "status": "OFFLINE_VALIDATED",
+      "machine_name": "H5P.AdvancedText"
+    },
+    {
+      "version": "1.16.27",
+      "status": "OFFLINE_VALIDATED",
+      "machine_name": "H5P.MultiChoice"
+    },
+    {
+      "version": "1.8.21",
+      "status": "OFFLINE_VALIDATED",
+      "machine_name": "H5P.TrueFalse"
+    },
+    {
+      "version": "1.14.37",
+      "status": "OFFLINE_VALIDATED",
+      "machine_name": "H5P.Blanks"
+    },
+    {
+      "version": "1.1.33",
+      "status": "OFFLINE_VALIDATED",
+      "machine_name": "H5P.Image"
+    },
+    {
+      "version": "1.5.29",
+      "status": "OFFLINE_VALIDATED",
+      "machine_name": "H5P.Audio"
+    },
+    {
+      "version": "1.6.79",
+      "status": "OFFLINE_VALIDATED",
+      "machine_name": "H5P.Video"
+    },
+    {
+      "version": "1.2.8",
+      "status": "OFFLINE_VALIDATED",
+      "machine_name": "H5P.Table"
+    }
+  ],
+  "media_qa": {
+    "wav": "PASS",
+    "mp4": "PASS",
+    "webm": "PASS",
+    "vtt": "PASS_FUNCTIONAL_SRCLANG_LIMITATION",
+    "responsive": "PASS_320_390_768_1366",
+    "external_links": "NOT_FETCHED"
+  },
+  "entrypoints": [
+    "doctor",
+    "preflight",
+    "build",
+    "view",
+    "stop-view"
+  ],
+  "not_available": [
+    "standalone question types",
+    "BranchingScenario",
+    "CoursePresentation",
+    "modify",
+    "repair",
+    "migrate",
+    "Moodle publication"
+  ],
+  "gates": {
+    "public_distribution": "PUBLIC_BETA_PREPARED",
+    "live_verified": false,
+    "teacher_distribution_ready": true,
+    "moodle": "NOT_TESTED",
+    "copilot_desktop_integration": "NOT_TESTED_USER_CONFIRMATION_REQUIRED",
+    "release_lock_present": false,
+    "publish_allowed": false,
+    "real_design_handoff": "PASS_V1_0_3"
+  },
+  "evidence": {
+    "synthetic_chapters": [
+      6
+    ],
+    "synthetic_candidate_sha256": "f2e001ee13916a4a1c6323530ac0b7d0b7d614664e749cc5bfe691f466732f0c",
+    "synthetic_functional_player": "PASS",
+    "mp4_webm_vtt": "PASS_WITH_SRCLANG_LIMITATION",
+    "historical_design_sha256": "220e2c6d970e13f2c49f149be180db56599b534bbd4c6da37b73dc76b45fffba",
+    "historical_assets_sha256": "b90db3d4c31a88e9491da19e25b318ac3e6c51f63ca95c6d056875d65044c9ec",
+    "scope": "local isolated QA; no Moodle"
+  },
+  "container_version": "1.15.1"
+}

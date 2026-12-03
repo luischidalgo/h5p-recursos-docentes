@@ -1,0 +1,19 @@
+:root { color-scheme: light; font-family: Inter, "Open Sans", system-ui, sans-serif; color: #18212f; background: #f5f7fa; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+.player-topbar { min-height: 58px; display: flex; align-items: center; gap: 12px; padding: 8px 18px; background: #fff; border-bottom: 1px solid #dbe2ea; }
+.brand { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 8px; background: #145b83; color: #fff; font-size: 14px; font-weight: 800; }
+.content-type { margin: 0; font-size: 16px; font-weight: 650; }
+.player-main { width: min(1120px, 100%); margin: 0 auto; padding: 20px 18px 28px; }
+.player-status { margin: 0 0 12px; color: #48576a; }
+.player-status[hidden] { display: none; }
+.player-status.is-error { color: #9c2525; padding: 12px; background: #fff0f0; border: 1px solid #e7b3b3; border-radius: 6px; }
+.player-container { width: 100%; min-height: 160px; }
+h5p-player { display: block; width: 100%; min-height: 160px; }
+.player-footer { padding: 10px 16px; text-align: center; color: #586577; font-size: 12px; border-top: 1px solid #dbe2ea; background: #fff; }
+@media (max-width: 600px) {
+  .player-topbar { padding-inline: 12px; }
+  .content-type { font-size: 14px; }
+  .player-main { padding: 10px 6px 18px; }
+  .player-footer { font-size: 11px; }
+}
