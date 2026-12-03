@@ -98,7 +98,7 @@
     "Moodle publication"
   ],
   "gates": {
-    "public_distribution": "PUBLIC_BETA_PREPARED",
+    "public_distribution": "PUBLIC_BETA_PUBLISHED",
     "live_verified": false,
     "teacher_distribution_ready": true,
     "moodle": "NOT_TESTED",
@@ -118,5 +118,11 @@
     "historical_assets_sha256": "b90db3d4c31a88e9491da19e25b318ac3e6c51f63ca95c6d056875d65044c9ec",
     "scope": "local isolated QA; no Moodle"
   },
-  "container_version": "1.15.1"
+  "container_version": "1.15.1",
+  "publication": {
+    "repository": "https://github.com/luischidalgo/h5p-recursos-docentes",
+    "visibility": "PUBLIC",
+    "branch": "main",
+    "current_release": "PENDING_VERIFICATION"
+  }
 }
